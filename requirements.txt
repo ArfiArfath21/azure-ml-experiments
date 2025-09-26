@@ -1,0 +1,7 @@
+pandas==2.3.2
+scikit-learn==1.7.2
+mlflow==3.4.0
+azureml-mlflow==1.60.0
+azure-ai-ml==1.29.0
+python-dotenv==1.1.1
+databricks-sdk==0.67.0
